@@ -1,4 +1,4 @@
-## About this page
+## About this page
 This page explains how to run the emulator.
 
 ## **Run the emulator**
