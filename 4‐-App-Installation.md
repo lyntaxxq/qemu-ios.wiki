@@ -4,4 +4,4 @@ This page explains how you can install apps to emulated iPod.
 Currently we can't do it but anyone interested with exploring can download the R/W nand (storage).
 - [Download R/W NAND from here.](https://github.com/devos50/qemu-ios-generate-nand/releases/tag/it2g_nand_filesystem)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c97b0b3e-9c5e-43fc-a49f-d2cbdfb79b93" />
+<img width="1105" height="325" alt="Screenshot 2025-10-26 at 22 55 29" src="https://github.com/user-attachments/assets/13593db2-81dd-4e2b-b1fb-de69f42f0001" />
