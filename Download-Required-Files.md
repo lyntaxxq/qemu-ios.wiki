@@ -1,4 +1,4 @@
-## **About this page**
+## About this page
 This page explains downloading needed files by emulator and explaning what is these files.
 
 ## **Download required files**
